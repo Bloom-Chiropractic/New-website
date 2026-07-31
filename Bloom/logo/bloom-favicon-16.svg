@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bloom Chiropractic">
+  <title>Bloom Chiropractic</title>
+  <rect width="64" height="64" rx="14" fill="#1F3A2E"/>
+  <g transform="translate(32 34) scale(1.02) translate(-60 -25)">
+  <g fill="#EBD3C7" transform="translate(0 0)">
+    <path d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z"/>
+    <path d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="rotate(-52 60 40)"/>
+    <path d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="rotate(52 60 40)"/>
+  </g>
+  </g>
+</svg>

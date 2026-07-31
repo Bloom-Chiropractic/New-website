@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31 6 56 130" role="img" aria-label="Happy Baby Doc">
+  <title>Happy Baby Doc</title>
+  <g fill="none" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#8AA893" d="M 56 132 C 56 108, 50 96, 52 78 C 54 62, 58 52, 58 40"/>
+    <path stroke="#8AA893" d="M 54 90 C 42 90, 34 82, 34 70 C 48 70, 54 78, 54 90 Z"/>
+    <path stroke="#F6E3DA" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="translate(-2 0)"/>
+    <path stroke="#F6E3DA" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="translate(-2 0) rotate(-52 60 40)"/>
+    <path stroke="#F6E3DA" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="translate(-2 0) rotate(52 60 40)"/>
+  </g>
+</svg>
