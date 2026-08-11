@@ -417,28 +417,28 @@
       .lens-cta .btn-group { flex-direction: column; align-items: stretch; }
       .lens-cta .btn-group .btn { text-align: center; }
     }
-    .dual-offer-bar { display:flex; align-items:stretch; background:var(--evergreen); font-family:var(--font-body); }
+    .dual-offer-bar { display:flex; align-items:stretch; background:var(--ink); font-family:var(--font-body); }
     .dual-offer-item { display:flex; align-items:center; justify-content:center; gap:0.75rem; flex:1; padding:0.6rem 1.5rem; text-decoration:none; color:var(--cream); transition:background 0.2s; }
     .dual-offer-item:hover { background:rgba(255,255,255,0.06); text-decoration:none; }
     .dual-offer-label { font-size:0.72rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; opacity:0.75; }
     .dual-offer-price { font-family:var(--font-display); font-size:1.05rem; color:#C4973F; line-height:1; }
     .dual-offer-cta { font-size:0.68rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; opacity:0.6; }
     .dual-offer-sep { width:1px; background:rgba(255,255,255,0.12); flex-shrink:0; }
-    @media (max-width:580px) { .dual-offer-bar { flex-direction:column; } .dual-offer-sep { width:auto; height:1px; } .dual-offer-item { padding:0.5rem 1rem; gap:0.5rem; } }
+    @media (max-width:580px) { .dual-offer-bar { flex-direction: row; } .dual-offer-sep { width: 1px; height: auto; } .dual-offer-item { padding: 0.5rem 0.75rem; gap: 0.4rem; flex-direction: column; align-items: flex-start; } .dual-offer-price { font-size: 1rem; } .dual-offer-label { font-size: 0.6rem; letter-spacing: 0.06em; white-space: normal; } .dual-offer-cta { font-size: 0.55rem; } }
   </style>
 </head>
 <body>
 
   <div class="dual-offer-bar">
     <a href="index.html#new-patients" class="dual-offer-item">
-      <span class="dual-offer-label">New Patient Chiropractic Special</span>
       <span class="dual-offer-price">$97</span>
+      <span class="dual-offer-label">New Patient Chiropractic Special</span>
       <span class="dual-offer-cta">Book Now →</span>
     </a>
     <div class="dual-offer-sep" aria-hidden="true"></div>
     <a href="stemwave.html" class="dual-offer-item">
-      <span class="dual-offer-label">StemWave Discovery Visit</span>
       <span class="dual-offer-price">$49</span>
+      <span class="dual-offer-label">StemWave Discovery Visit</span>
       <span class="dual-offer-cta">Learn More →</span>
     </a>
   </div>
