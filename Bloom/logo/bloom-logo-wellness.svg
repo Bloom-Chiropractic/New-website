@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" role="img" aria-label="Bloom Chiropractic and Wellness Center">
+  <title>Bloom Chiropractic and Wellness Center</title>
+  <!-- Botanical mark (scaled to 70px tall) -->
+  <g transform="scale(0.538) translate(-27, -4)">
+    <g fill="none" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#3D6B52" d="M 50 132 C 50 110, 62 98, 59 78 C 56 60, 49 54, 50 44"/>
+      <path stroke="#C4973F" d="M 58 132 C 58 108, 46 96, 49 76 C 52 56, 60 48, 60 36"/>
+      <path stroke="#3D6B52" d="M 52 84 C 40 84, 32 76, 32 64 C 46 64, 52 72, 52 84 Z"/>
+      <path stroke="#C4973F" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z"/>
+      <path stroke="#C4973F" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="rotate(-52 60 40)"/>
+      <path stroke="#C4973F" d="M 60 40 C 51 32, 51 16, 60 10 C 69 16, 69 32, 60 40 Z" transform="rotate(52 60 40)"/>
+    </g>
+  </g>
+  <!-- "Bloom" in display serif -->
+  <text x="40" y="41"
+    font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif"
+    font-weight="bold" font-size="34"
+    fill="#C4973F"
+    letter-spacing="-0.5">Bloom</text>
+  <!-- "Chiropractic and Wellness Center" -->
+  <text x="41" y="57"
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="500" font-size="10.5"
+    fill="#3D6B52"
+    letter-spacing="0">Chiropractic and Wellness Center</text>
+</svg>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wellness Blog | Bloom Chiropractic & Wellness | Missoula, MT</title>
+  <meta name="description" content="Practical wellness insights from Dr. Linda Matz and the Bloom Chiropractic team in Missoula, MT — chiropractic care, neurofeedback, laser therapy, nutrition, and whole-body healing.">
+  <link rel="canonical" href="https://bloomchiropractor.com/blog">
+  <link rel="icon" href="Bloom/logo/bloom-favicon-16.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": "https://bloomchiropractor.com/blog",
+        "name": "Bloom Wellness Blog",
+        "description": "Practical wellness insights from Dr. Linda Matz and the Bloom Chiropractic team in Missoula, MT.",
+        "url": "https://bloomchiropractor.com/blog",
+        "publisher": { "@id": "https://bloomchiropractor.com/#practice" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Bloom Chiropractic", "item": "https://bloomchiropractor.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Wellness Blog", "item": "https://bloomchiropractor.com/blog" }
+        ]
+      },
+      {
+        "@type": ["MedicalBusiness", "LocalBusiness"],
+        "@id": "https://bloomchiropractor.com/#practice",
+        "name": "Bloom Chiropractic and Wellness Center",
+        "url": "https://bloomchiropractor.com",
+        "telephone": "+14062035180",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3700 S Russell St",
+          "addressLocality": "Missoula",
+          "addressRegion": "MT",
+          "postalCode": "59801",
+          "addressCountry": "US"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ── TOKENS ─────────────────────────────────────────────────── */
+    :root {
+      --cream:      #F4F9F2;
+      --sand:       #E3DBF0;
+      --linen:      #C6B8D4;
+      --ink:        #1B2A22;
+      --body:       #4A5A50;
+      --muted:      #7A8A80;
+      --evergreen:  #1F3A2E;
+      --forest:     #2A4A3A;
+      --moss:       #3D6B52;
+      --sage:       #8AA893;
+      --clay:       #C4973F;
+      --rose:       #8B5E7E;
+      --blush:      #E6D2EA;
+      --font-display: 'Lora', Georgia, serif;
+      --font-body:    'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* ── BASE ───────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); font-size: 18px; line-height: 1.65; color: var(--body); background: var(--cream); -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: var(--moss); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); font-weight: 600; }
+    h1 { font-size: clamp(2.1rem, 4.5vw, 3.25rem); line-height: 1.08; letter-spacing: -0.01em; }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.15; }
+    h3 { font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.2; }
+
+    .eyebrow {
+      display: inline-block; font-family: var(--font-body); font-weight: 800;
+      font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--clay);
+    }
+    .eyebrow-light { color: var(--blush); }
+
+    /* ── LAYOUT ─────────────────────────────────────────────────── */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 2rem; }
+    .section     { padding: 6rem 0; }
+    .section--sand { background: var(--sand); }
+    .section--dark { background: var(--evergreen); }
+    .rule { width: 3rem; height: 3px; background: var(--clay); border-radius: 2px; margin: 1.25rem 0 1.75rem; }
+
+    /* ── BUTTONS ────────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--font-body); font-weight: 800; font-size: 0.875rem;
+      letter-spacing: 0.03em; border-radius: 4px; padding: 0.875rem 1.75rem;
+      border: 2px solid transparent; cursor: pointer; transition: opacity 0.15s, transform 0.1s;
+      white-space: nowrap; text-decoration: none !important; line-height: 1;
+    }
+    .btn:hover  { opacity: 0.87; transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn-primary { background: var(--clay); color: #fff; }
+    .btn-outline-light { background: transparent; color: var(--cream); border-color: rgba(255,255,255,0.35); }
+    .btn-blush  { background: var(--blush); color: var(--evergreen); }
+    .btn-group  { display: flex; flex-wrap: wrap; gap: 0.875rem; align-items: center; }
+
+    /* ── HEADER ─────────────────────────────────────────────────── */
+    .site-header {
+      position: sticky; top: 0; z-index: 200;
+      background: var(--cream); border-bottom: 1px solid var(--linen);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.4rem 2rem; max-width: 1160px; margin: 0 auto; gap: 1.5rem;
+    }
+    .site-logo-wrap { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+    .site-logo { height: 5rem; width: auto; display: block; }
+    .site-nav { display: flex; align-items: center; gap: 0; }
+    .site-nav > a {
+      font-weight: 800; font-size: 0.72rem; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--ink);
+      padding: 0.45rem 0.75rem; border-radius: 3px; transition: color 0.15s;
+    }
+    .site-nav > a:hover { color: var(--moss); text-decoration: none; }
+    .site-nav > a.active { color: var(--clay); }
+    .nav-dd-item { position: relative; }
+    .nav-dd-trigger {
+      font-family: var(--font-body); font-weight: 800; font-size: 0.72rem;
+      letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink);
+      padding: 0.45rem 0.75rem; border-radius: 3px;
+      background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; gap: 0.25rem; transition: color 0.15s;
+    }
+    .nav-dd-trigger:hover { color: var(--moss); }
+    .nav-chevron { font-size: 0.6rem; transition: transform 0.18s; line-height: 1; }
+    .nav-dd-item.dd-open .nav-chevron { transform: rotate(180deg); }
+    .nav-dd {
+      position: absolute; top: calc(100% + 0.5rem); left: -0.5rem;
+      background: var(--forest); border-radius: 6px; min-width: 220px;
+      padding: 0.5rem 0; z-index: 400;
+      opacity: 0; pointer-events: none; transform: translateY(-6px);
+      transition: opacity 0.16s, transform 0.16s;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav-dd-item:hover .nav-dd,
+    .nav-dd-item.dd-open .nav-dd { opacity: 1; pointer-events: all; transform: translateY(0); }
+    .nav-dd a {
+      display: block; padding: 0.52rem 1.2rem;
+      font-size: 0.82rem; font-weight: 400; letter-spacing: 0.01em;
+      text-transform: none; color: var(--sage);
+      transition: color 0.12s, background 0.12s;
+    }
+    .nav-dd a:hover { color: var(--cream); background: rgba(255,255,255,0.05); text-decoration: none; }
+    .nav-dd a.active { color: var(--cream); }
+    .nav-dd-hd {
+      display: block; padding: 0.4rem 1.2rem 0.15rem;
+      font-size: 0.6rem; font-weight: 800; letter-spacing: 0.14em;
+      text-transform: uppercase; color: rgba(255,255,255,0.3);
+    }
+    .nav-dd-sep { height: 1px; background: rgba(255,255,255,0.08); margin: 0.35rem 0; }
+    .nav-toggle {
+      display: none; background: none; border: none; cursor: pointer;
+      padding: 0.5rem; flex-direction: column; gap: 5px;
+    }
+    .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); border-radius: 2px; transition: 0.2s; }
+    .header-cta { display: flex; }
+    @media (max-width: 960px) {
+      .nav-toggle { display: flex; }
+      .site-nav {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--cream); border-bottom: 1px solid var(--linen);
+        flex-direction: column; align-items: stretch; padding: 0.4rem 1.5rem; gap: 0; z-index: 300;
+      }
+      .site-nav.open { display: flex; }
+      .site-nav > a { padding: 0.7rem 0; border-bottom: 1px solid var(--linen); font-size: 0.8rem; }
+      .nav-dd-trigger { padding: 0.7rem 0; border-bottom: 1px solid var(--linen); width: 100%; justify-content: space-between; font-size: 0.8rem; }
+      .nav-dd { position: static; background: var(--sand); border-radius: 0; min-width: auto; padding: 0; opacity: 1; pointer-events: all; transform: none; border: none; border-bottom: 1px solid var(--linen); display: none; }
+      .nav-dd-item.dd-open .nav-dd { display: block; }
+      .nav-dd a { color: var(--body); padding: 0.55rem 1rem; border-bottom: 1px solid var(--linen); font-size: 0.85rem; }
+      .nav-dd-hd { display: none; }
+      .nav-dd-sep { display: none; }
+      .header-cta { display: none; }
+    }
+
+    /* ── FOOTER ─────────────────────────────────────────────────── */
+    .site-footer { background: var(--forest); padding: 4rem 0 2rem; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .footer-logo-wrap { display: flex; text-decoration: none; margin-bottom: 1.25rem; }
+    .footer-logo { height: 7.5rem; width: auto; background: rgba(255,255,255,0.92); border-radius: 6px; padding: 5px 10px; }
+    .footer-brand p { font-size: 0.875rem; color: var(--sage); line-height: 1.6; max-width: 30ch; }
+    .footer-col h4 { font-family: var(--font-display); font-size: 0.875rem; color: var(--cream); margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-col ul li a { font-size: 0.875rem; color: var(--sage); }
+    .footer-col ul li a:hover { color: var(--cream); text-decoration: none; }
+    .footer-address { font-style: normal; font-size: 0.875rem; color: var(--sage); line-height: 1.8; }
+    .footer-address a { color: var(--sage); }
+    .footer-address a:hover { color: var(--cream); text-decoration: none; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding-top: 1.5rem; }
+    .footer-bottom p { font-size: 0.775rem; color: var(--sage); }
+    .footer-bottom a { color: var(--sage); }
+    .footer-bottom a:hover { color: var(--cream); text-decoration: none; }
+    @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 2rem; } .footer-bottom { flex-direction: column; align-items: flex-start; } }
+
+    /* ── BLOG HERO ──────────────────────────────────────────────── */
+    .blog-hero {
+      background: var(--evergreen);
+      padding: 5rem 0 4rem;
+      text-align: center;
+    }
+    .blog-hero h1 { color: var(--cream); margin: 0.75rem 0 1.25rem; }
+    .blog-hero-sub { font-size: 1.0625rem; color: var(--sage); max-width: 56ch; margin: 0 auto; line-height: 1.7; }
+
+    /* ── CATEGORIES ─────────────────────────────────────────────── */
+    .blog-cats {
+      background: var(--cream);
+      border-bottom: 1px solid var(--linen);
+      padding: 1.25rem 0;
+      position: sticky; top: 74px; z-index: 100;
+    }
+    .blog-cats-inner {
+      display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;
+    }
+    .cat-btn {
+      font-family: var(--font-body); font-weight: 800; font-size: 0.7rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.4rem 1rem; border-radius: 100px;
+      border: 1.5px solid var(--linen); background: none; cursor: pointer;
+      color: var(--body); transition: all 0.15s;
+    }
+    .cat-btn:hover, .cat-btn.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+
+    /* ── BLOG GRID ──────────────────────────────────────────────── */
+    .blog-grid-section { padding: 4rem 0 6rem; }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    @media (max-width: 900px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 580px) { .blog-grid { grid-template-columns: 1fr; } }
+
+    .blog-card {
+      background: var(--cream);
+      border: 1px solid var(--linen);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s;
+    }
+    .blog-card:hover { border-color: var(--sage); }
+
+    .blog-card-img {
+      aspect-ratio: 16 / 9;
+      background: var(--sand);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .blog-card-img-placeholder {
+      width: 100%; height: 100%;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .blog-card-body { padding: 1.75rem; flex: 1; display: flex; flex-direction: column; gap: 0.75rem; }
+    .blog-card-meta { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+    .blog-cat-tag {
+      font-family: var(--font-body); font-weight: 800; font-size: 0.62rem;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--clay); background: var(--blush);
+      padding: 0.2rem 0.6rem; border-radius: 3px;
+    }
+    .blog-date { font-size: 0.78rem; color: var(--muted); }
+    .blog-card h3 { color: var(--ink); font-size: 1.1rem; line-height: 1.3; }
+    .blog-card h3 a { color: var(--ink); }
+    .blog-card h3 a:hover { color: var(--moss); text-decoration: none; }
+    .blog-card-excerpt { font-size: 0.9375rem; color: var(--body); line-height: 1.65; flex: 1; }
+    .blog-read-more {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-family: var(--font-body); font-weight: 800; font-size: 0.78rem;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--moss);
+      margin-top: 0.5rem; transition: gap 0.15s;
+    }
+    .blog-read-more:hover { gap: 0.65rem; text-decoration: none; }
+
+    /* ── FEATURED (first card) ──────────────────────────────────── */
+    .blog-card--featured {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 3px solid var(--clay);
+    }
+    .blog-card--featured .blog-card-img { aspect-ratio: auto; min-height: 260px; }
+    .blog-card--featured .blog-card-body { padding: 2.5rem; justify-content: center; }
+    .blog-card--featured h3 { font-size: clamp(1.3rem, 2.5vw, 1.6rem); }
+    @media (max-width: 760px) {
+      .blog-card--featured { grid-template-columns: 1fr; }
+      .blog-card--featured .blog-card-img { min-height: 200px; }
+    }
+
+    /* ── NEWSLETTER ─────────────────────────────────────────────── */
+    .newsletter { background: var(--sand); padding: 5rem 0; }
+    .newsletter-inner {
+      max-width: 560px; margin: 0 auto; text-align: center;
+    }
+    .newsletter h2 { margin: 0.75rem 0 1rem; }
+    .newsletter p { font-size: 1rem; color: var(--body); margin-bottom: 2rem; }
+    .newsletter-form { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+    .newsletter-input {
+      flex: 1; min-width: 220px;
+      font-family: var(--font-body); font-size: 1rem;
+      padding: 0.875rem 1.25rem; border: 1.5px solid var(--linen);
+      border-radius: 4px; background: var(--cream); color: var(--ink);
+      outline: none;
+    }
+    .newsletter-input:focus { border-color: var(--moss); }
+    .newsletter-note { font-size: 0.8rem; color: var(--muted); margin-top: 1rem; }
+
+    /* ── CTA ────────────────────────────────────────────────────── */
+    .blog-cta { background: var(--evergreen); padding: 5rem 0; text-align: center; }
+    .blog-cta h2 { color: var(--cream); margin-bottom: 0.875rem; }
+    .blog-cta p { color: var(--sage); max-width: 44ch; margin: 0 auto 2.25rem; font-size: 1.0625rem; }
+
+    /* SVG illustration placeholders */
+    .placeholder-leaf {
+      opacity: 0.18;
+    }
+    .dual-offer-bar { display:flex; align-items:stretch; background:var(--evergreen); font-family:var(--font-body); }
+    .dual-offer-item { display:flex; align-items:center; justify-content:center; gap:0.75rem; flex:1; padding:0.6rem 1.5rem; text-decoration:none; color:var(--cream); transition:background 0.2s; }
+    .dual-offer-item:hover { background:rgba(255,255,255,0.06); text-decoration:none; }
+    .dual-offer-label { font-size:0.72rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; opacity:0.75; }
+    .dual-offer-price { font-family:var(--font-display); font-size:1.05rem; color:#C4973F; line-height:1; }
+    .dual-offer-cta { font-size:0.68rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; opacity:0.6; }
+    .dual-offer-sep { width:1px; background:rgba(255,255,255,0.12); flex-shrink:0; }
+    @media (max-width:580px) { .dual-offer-bar { flex-direction:column; } .dual-offer-sep { width:auto; height:1px; } .dual-offer-item { padding:0.5rem 1rem; gap:0.5rem; } }
+  </style>
+</head>
+<body>
+
+  <div class="dual-offer-bar">
+    <a href="index.html#new-patients" class="dual-offer-item">
+      <span class="dual-offer-label">New Patient Chiropractic Special</span>
+      <span class="dual-offer-price">$97</span>
+      <span class="dual-offer-cta">Book Now →</span>
+    </a>
+    <div class="dual-offer-sep" aria-hidden="true"></div>
+    <a href="stemwave.html" class="dual-offer-item">
+      <span class="dual-offer-label">Stemwave Discovery Visit</span>
+      <span class="dual-offer-price">$49</span>
+      <span class="dual-offer-cta">Learn More →</span>
+    </a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo-wrap" aria-label="Bloom Chiropractic and Wellness Center — home">
+        <img class="site-logo" src="Bloom/logo/bloom-logo-horizontal.png" alt="Bloom Chiropractic and Wellness Center">
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"
+        onclick="const nav=document.querySelector('.site-nav');nav.classList.toggle('open');this.setAttribute('aria-expanded',nav.classList.contains('open'))">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <div class="nav-dd-item">
+          <button class="nav-dd-trigger" aria-haspopup="true" aria-expanded="false">
+            Services <span class="nav-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dd" role="menu">
+            <span class="nav-dd-hd">Dedicated pages</span>
+            <a href="stemwave.html" role="menuitem">StemWave Therapy · $49</a>
+            <a href="erchonia-laser.html" role="menuitem">Erchonia Cold Laser</a>
+            <a href="lens-neurofeedback.html" role="menuitem">LENS Neurofeedback</a>
+            <a href="nutritional-therapy.html" role="menuitem">Nutritional Therapy</a>
+            <div class="nav-dd-sep"></div>
+            <span class="nav-dd-hd">All techniques</span>
+            <a href="index.html#services" role="menuitem">Blair Upper Cervical</a>
+            <a href="index.html#services" role="menuitem">Spinal Decompression</a>
+            <a href="index.html#services" role="menuitem">Gillespie Approach</a>
+            <a href="index.html#services" role="menuitem">Activator Methods</a>
+            <a href="index.html#services" role="menuitem">Trigger Point Therapy</a>
+            <a href="index.html#services" role="menuitem">Joint Care</a>
+          </div>
+        </div>
+        <div class="nav-dd-item">
+          <button class="nav-dd-trigger" aria-haspopup="true" aria-expanded="false">
+            Resources <span class="nav-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dd" role="menu">
+            <a href="index.html#book" role="menuitem">Book Appointment</a>
+            <a href="index.html#new-patients" role="menuitem">New Patients Info</a>
+            <a href="index.html#conditions" role="menuitem">Conditions We Treat</a>
+            <a href="index.html#about" role="menuitem">About Dr. Linda</a>
+            <a href="blog.html" role="menuitem" class="active">Wellness Blog</a>
+            <a href="happybabydoc.html" role="menuitem">Happy Baby Doc</a>
+            <div class="nav-dd-sep"></div>
+            <a href="tel:+14062035180" role="menuitem">Call (406) 203-5180</a>
+          </div>
+        </div>
+        <a href="index.html#new-patients">New Patients</a>
+      </nav>
+      <div class="header-cta">
+        <a href="index.html#book" class="btn btn-primary">Book Online</a>
+      </div>
+    </div>
+  </header>
+<!-- HERO -->
+  <section class="blog-hero">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">Bloom Wellness Blog</span>
+      <h1>Insights for a healthier life</h1>
+      <p class="blog-hero-sub">Practical guidance on chiropractic care, neurofeedback, laser therapy, whole-food nutrition, and healing your body the right way. From Dr. Linda Matz and the Bloom team in Missoula, MT.</p>
+    </div>
+  </section>
+
+  <!-- CATEGORY FILTER -->
+  <div class="blog-cats">
+    <div class="container">
+      <div class="blog-cats-inner">
+        <button class="cat-btn active">All Posts</button>
+        <button class="cat-btn">Chiropractic</button>
+        <button class="cat-btn">Neurofeedback</button>
+        <button class="cat-btn">Laser Therapy</button>
+        <button class="cat-btn">Nutrition</button>
+        <button class="cat-btn">Pediatric Care</button>
+        <button class="cat-btn">Wellness</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOG GRID -->
+  <section class="blog-grid-section">
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- Featured post -->
+        <article class="blog-card blog-card--featured">
+          <div class="blog-card-img">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="640" height="360" fill="#E4DACA"/>
+              <ellipse cx="320" cy="180" rx="90" ry="110" fill="#D4CBBA" class="placeholder-leaf"/>
+              <path d="M270 100 C310 60 360 80 380 130 C400 180 380 240 320 260 C260 280 220 240 230 180 C240 140 260 120 270 100Z" fill="#C5BAA8" opacity="0.3"/>
+              <circle cx="320" cy="175" r="45" fill="#BAB0A0" opacity="0.25"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Chiropractic</span>
+              <span class="blog-date">July 2026</span>
+            </div>
+            <h3><a href="index.html#services">Blair Upper Cervical Chiropractic: what it is and why it matters</a></h3>
+            <p class="blog-card-excerpt">Most people think of chiropractic as cracking backs. Blair Upper Cervical is different. It targets the atlas and axis (the top two vertebrae), where misalignment has the greatest impact on your central nervous system, affecting everything from headaches to immune function. Dr. Linda explains what makes this approach unique and who it helps most.</p>
+            <a href="index.html#services" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="blog-card">
+          <div class="blog-card-img" style="background: var(--linen);">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="480" height="270" fill="#E4DACA"/>
+              <circle cx="240" cy="135" r="55" fill="#D4CBBA" opacity="0.4"/>
+              <path d="M180 100 Q240 60 300 100 Q320 140 280 180 Q240 200 200 180 Q170 150 180 100Z" fill="#C0B8AA" opacity="0.35"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Neurofeedback</span>
+              <span class="blog-date">July 2026</span>
+            </div>
+            <h3><a href="lens-neurofeedback.html">How LENS Neurofeedback resets your brain, without effort</a></h3>
+            <p class="blog-card-excerpt">Unlike traditional biofeedback, LENS is completely passive. You simply relax while a tiny electromagnetic signal (1/300th of a cell phone) helps your brain reorganize itself. Here's what happens during a session and why so many patients notice a difference within 1–3 visits.</p>
+            <a href="lens-neurofeedback.html" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="blog-card">
+          <div class="blog-card-img" style="background: var(--linen);">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="480" height="270" fill="#DDD5C8"/>
+              <rect x="190" y="80" width="100" height="140" rx="50" fill="#CFC7BA" opacity="0.45"/>
+              <ellipse cx="240" cy="85" rx="30" ry="35" fill="#C5BDB1" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Laser Therapy</span>
+              <span class="blog-date">June 2026</span>
+            </div>
+            <h3><a href="erchonia-laser.html">Erchonia cold laser: what it is, what it isn't, and what the research shows</a></h3>
+            <p class="blog-card-excerpt">Over 10,000 published studies support low-level laser therapy. But there's a lot of confusion about how it actually works. We break down the biology (ATP production, nitric oxide, cellular repair) in plain language, and explain why FDA clearance matters.</p>
+            <a href="erchonia-laser.html" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article class="blog-card">
+          <div class="blog-card-img" style="background: var(--linen);">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="480" height="270" fill="#E8E0D3"/>
+              <path d="M160 180 Q200 100 240 130 Q280 160 320 90 Q360 120 380 180Z" fill="#D0C8BB" opacity="0.5"/>
+              <circle cx="200" cy="140" r="25" fill="#C8C0B3" opacity="0.4"/>
+              <circle cx="320" cy="130" r="20" fill="#C8C0B3" opacity="0.35"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Nutrition</span>
+              <span class="blog-date">June 2026</span>
+            </div>
+            <h3><a href="nutritional-therapy.html">Why whole-food supplements work differently, and why it matters</a></h3>
+            <p class="blog-card-excerpt">Not all supplements are created equal. Standard Process uses whole-food ingredients, not isolated nutrients. The difference shows up in how your body absorbs and uses them. Dr. Linda explains why she chose Standard Process as Bloom's supplement partner after nearly 30 years of practice.</p>
+            <a href="nutritional-therapy.html" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="blog-card">
+          <div class="blog-card-img" style="background: var(--linen);">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="480" height="270" fill="#E2DAD0"/>
+              <ellipse cx="240" cy="145" rx="70" ry="80" fill="#D2CAC0" opacity="0.4"/>
+              <ellipse cx="240" cy="95" rx="28" ry="32" fill="#CAC2B8" opacity="0.5"/>
+              <line x1="240" y1="127" x2="240" y2="225" stroke="#BEB6AC" stroke-width="6" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Pediatric Care</span>
+              <span class="blog-date">May 2026</span>
+            </div>
+            <h3><a href="happybabydoc.html">The Gillespie Approach: gentle chiropractic for pregnancy and newborns</a></h3>
+            <p class="blog-card-excerpt">The Gillespie Approach uses an extremely light touch, almost imperceptible force, to release tension in the dura and craniosacral system. Dr. Linda explains why this matters for infants who had a difficult birth, and what parents typically notice in the weeks after treatment.</p>
+            <a href="happybabydoc.html" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+        <!-- Post 6 -->
+        <article class="blog-card">
+          <div class="blog-card-img" style="background: var(--linen);">
+            <svg class="blog-card-img-placeholder" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="480" height="270" fill="#DDD5C5"/>
+              <path d="M150 200 Q190 130 240 160 Q290 190 340 110 Q380 140 400 200Z" fill="#CCC5B5" opacity="0.45"/>
+              <circle cx="240" cy="120" r="35" fill="#C0B9A9" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-cat-tag">Wellness</span>
+              <span class="blog-date">May 2026</span>
+            </div>
+            <h3><a href="stemwave.html">What Tony Matz learned treating his own chronic knee pain with StemWave</a></h3>
+            <p class="blog-card-excerpt">Tony didn't set out to become a StemWave provider. He started as a patient. After years of managing a chronic knee injury, he experienced the results himself and decided to bring the technology to Missoula. Here's his story, and what the science says about acoustic wave therapy for soft-tissue injuries.</p>
+            <a href="stemwave.html" class="blog-read-more">Read the full post →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <span class="eyebrow">Stay in the loop</span>
+        <h2>New posts, delivered to your inbox</h2>
+        <p>Practical wellness insights. No fluff, no spam. Unsubscribe any time.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input class="newsletter-input" type="email" placeholder="your@email.com" aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-note">We respect your privacy. Your email stays with us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="blog-cta section--dark">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">Ready to feel better?</span>
+      <h2>Book an appointment at Bloom</h2>
+      <p>Reading about wellness is a start. The next step is coming in. We'd love to meet you.</p>
+      <div class="btn-group" style="justify-content: center;">
+        <a href="index.html#book" class="btn btn-blush btn-lg">Book Online →</a>
+        <a href="tel:+14062035180" class="btn btn-outline-light btn-lg">Call (406) 203-5180</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo-wrap" aria-label="Bloom Chiropractic and Wellness Center — home">
+            <img class="footer-logo" src="Bloom/logo/bloom-logo-horizontal.png" alt="Bloom Chiropractic and Wellness Center">
+          </a>
+          <p>Bloom Chiropractic and Wellness Center · 3700 S Russell St, Missoula, MT 59801.</p>
+          <p style="margin-top: 0.75rem;">Dr. Linda Matz, DC, 3rd generation chiropractor serving Missoula since the 1990s.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul>
+            <li><a href="stemwave.html">StemWave Therapy</a></li>
+            <li><a href="erchonia-laser.html">Cold Laser Therapy</a></li>
+            <li><a href="lens-neurofeedback.html">LENS Neurofeedback</a></li>
+            <li><a href="nutritional-therapy.html">Nutritional Therapy</a></li>
+            <li><a href="index.html#services">All Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address class="footer-address">
+            <a href="tel:4062035180">(406) 203-5180</a><br>
+            <a href="mailto:office@bloomchiropractor.com">office@bloomchiropractor.com</a><br><br>
+            3700 S Russell St<br>
+            Missoula, MT 59801
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Bloom Chiropractic and Wellness Center · Dr. Linda Matz, DC</p>
+        <p><a href="index.html">Home</a>&ensp;·&ensp;<a href="blog.html">Blog</a>&ensp;·&ensp;<span>Privacy</span>&ensp;·&ensp;<a href="happybabydoc.html">Happy Baby Doc</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function(){
+    document.querySelectorAll('.nav-dd-trigger').forEach(function(btn){
+      btn.addEventListener('click', function(e){
+        e.stopPropagation();
+        var item = this.closest('.nav-dd-item');
+        var open = item.classList.contains('dd-open');
+        document.querySelectorAll('.nav-dd-item.dd-open').forEach(function(i){
+          i.classList.remove('dd-open');
+          i.querySelector('.nav-dd-trigger').setAttribute('aria-expanded','false');
+        });
+        if (!open) { item.classList.add('dd-open'); this.setAttribute('aria-expanded','true'); }
+      });
+    });
+    document.addEventListener('click', function(){
+      document.querySelectorAll('.nav-dd-item.dd-open').forEach(function(i){
+        i.classList.remove('dd-open');
+        i.querySelector('.nav-dd-trigger').setAttribute('aria-expanded','false');
+      });
+    });
+
+    document.querySelectorAll('.cat-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('.cat-btn').forEach(function(b){ b.classList.remove('active'); });
+        this.classList.add('active');
+      });
+    });
+  })();
+  </script>
+
+
+  <!-- GLOBAL REFINEMENTS: typography, hover effects, visual cohesion -->
+  <style>
+    /* ── FONT RENDERING ───────────────────────────────────────── */
+    body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    h1, h2, h3, h4 { text-rendering: optimizeLegibility; }
+    @supports (text-wrap: balance) { h2, h3 { text-wrap: balance; } }
+
+    /* ── SHADOW & GLOW TOKENS ─────────────────────────────────── */
+    :root {
+      --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 14px rgba(0,0,0,0.08), 0 2px 5px rgba(0,0,0,0.04);
+      --shadow-lg: 0 12px 30px rgba(0,0,0,0.11), 0 4px 10px rgba(0,0,0,0.05);
+      --shadow-xl: 0 24px 56px rgba(0,0,0,0.14), 0 8px 16px rgba(0,0,0,0.06);
+      --glow-gold:    0 4px 18px rgba(196,151,63,0.32);
+      --glow-gold-lg: 0 6px 28px rgba(196,151,63,0.5);
+    }
+
+    /* ── SMOOTH SCROLL ────────────────────────────────────────── */
+    html { scroll-behavior: smooth; }
+    :target { scroll-margin-top: 6rem; }
+
+    /* ── SELECTION ────────────────────────────────────────────── */
+    ::selection       { background: rgba(196,151,63,0.22); color: var(--ink, #0D1910); }
+    ::-moz-selection  { background: rgba(196,151,63,0.22); color: var(--ink, #0D1910); }
+
+    /* ── FOCUS RING ───────────────────────────────────────────── */
+    :focus-visible {
+      outline: 2px solid var(--gold, var(--clay, #C4973F));
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    :focus:not(:focus-visible) { outline: none; }
+
+    /* ── NAV UNDERLINE HOVER ──────────────────────────────────── */
+    .site-nav > a { position: relative; }
+    .site-nav > a::after {
+      content: '';
+      position: absolute;
+      left: 0.85rem; right: 0.85rem;
+      bottom: 4px; height: 1.5px;
+      background: var(--gold, var(--clay, #C4973F));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.22s cubic-bezier(0.25, 0.1, 0.25, 1);
+    }
+    .site-nav > a:hover { text-decoration: none; }
+    .site-nav > a:hover::after { transform: scaleX(1); }
+
+    /* ── PRIMARY BUTTON GOLD GLOW ─────────────────────────────── */
+    .btn-primary { box-shadow: var(--glow-gold); }
+    .btn-primary:hover {
+      box-shadow: var(--glow-gold-lg);
+      transform: translateY(-2px);
+    }
+    .btn-primary:active { transform: translateY(0); box-shadow: var(--glow-gold); }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.08); }
+
+    /* ── FOOTER LINK HOVER ────────────────────────────────────── */
+    .footer-col ul a {
+      transition: color 0.15s ease, padding-left 0.18s ease;
+      display: inline-block;
+    }
+    .footer-col ul a:hover { color: var(--cream, #F4F9F2); padding-left: 4px; }
+
+    /* ── ACCORD TRIGGER HOVER ─────────────────────────────────── */
+    .accord-trigger { transition: background 0.15s ease; }
+
+    /* ── NUMERIC FORMATTING ───────────────────────────────────── */
+    .stat-card-num, .dual-offer-price, .rating-big, .stat-num,
+    .offer-card-price, .schedule-card-price, .hero-stat-value {
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: "tnum" 1;
+    }
+  </style>
+</body>
+</html>
